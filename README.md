@@ -29,7 +29,7 @@ concluídos, registra um feedback de dificuldade e consulta o histórico de trei
 - Emulador com **Android 7.0 (API 24) ou superior**, de preferência API 34 ou 36, ou um celular Android com depuração USB.
 
 ## Como compilar e executar
-1. Clone o repositório: `git clone <URL-DO-REPOSITORIO>`
+1. Clone o repositório: `git clone https://github.com/phtav/acadtreino`
 2. No Android Studio: **File > Open** e selecione a pasta do projeto (a que contém `settings.gradle.kts`).
 3. Aguarde o **Gradle Sync** terminar. Se pedir para instalar o SDK 36, aceite.
 4. Crie ou selecione um emulador em **Tools > Device Manager**.
