@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Dados sensíveis: NUNCA versionar
+secrets.properties
+.env
+*.jks
+*.keystore
+google-services.json

@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tema de plataforma apenas para a janela; toda a UI é Jetpack Compose -->
+    <style name="Theme.Treinos" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

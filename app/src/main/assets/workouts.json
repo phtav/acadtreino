@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Treino A",
+    "focus": "Peito e tríceps",
+    "durationMin": 55,
+    "description": "Foco em hipertrofia. Descanse 60 segundos entre as séries.",
+    "exercises": [
+      { "id": 1, "name": "Supino reto", "sets": 4, "reps": "10", "loadKg": 40, "notes": "Controle a descida da barra" },
+      { "id": 2, "name": "Supino inclinado com halteres", "sets": 3, "reps": "12", "loadKg": 16 },
+      { "id": 3, "name": "Crucifixo na máquina", "sets": 3, "reps": "12", "loadKg": 30 },
+      { "id": 4, "name": "Tríceps na polia", "sets": 4, "reps": "12", "loadKg": 25, "notes": "Mantenha os cotovelos junto ao corpo" },
+      { "id": 5, "name": "Mergulho no banco", "sets": 3, "reps": "15" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Treino B",
+    "focus": "Costas e bíceps",
+    "durationMin": 50,
+    "exercises": [
+      { "id": 6, "name": "Puxada frontal", "sets": 4, "reps": "10", "loadKg": 45 },
+      { "id": 7, "name": "Remada curvada", "sets": 4, "reps": "10", "loadKg": 35, "notes": "Coluna neutra" },
+      { "id": 8, "name": "Remada baixa", "sets": 3, "reps": "12", "loadKg": 40 },
+      { "id": 9, "name": "Rosca direta", "sets": 3, "reps": "12", "loadKg": 20 },
+      { "id": 10, "name": "Rosca martelo", "sets": 3, "reps": "12", "loadKg": 12 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Treino C",
+    "focus": "Pernas e abdômen",
+    "durationMin": 60,
+    "description": "Dia mais pesado da semana. Não esqueça de aquecer!",
+    "exercises": [
+      { "id": 11, "name": "Agachamento livre", "sets": 4, "reps": "10", "loadKg": 50, "notes": "Joelhos alinhados com os pés" },
+      { "id": 12, "name": "Leg press 45°", "sets": 4, "reps": "12", "loadKg": 120 },
+      { "id": 13, "name": "Cadeira extensora", "sets": 3, "reps": "15", "loadKg": 40 },
+      { "id": 14, "name": "Mesa flexora", "sets": 3, "reps": "12", "loadKg": 35 },
+      { "id": 15, "name": "Prancha abdominal", "sets": 3, "reps": "40s" },
+      { "id": 16, "name": "Abdominal infra", "sets": 3, "reps": "20" }
+    ]
+  }
+]
